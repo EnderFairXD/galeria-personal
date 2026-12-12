@@ -2,7 +2,7 @@
   "expo": {
     "name": "Galería",
     "slug": "galeria-personal",
-    "version": "1.8.1",
+    "version": "1.9.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "scheme": "galeriapersonal",
@@ -42,7 +42,8 @@
       ],
       "./plugins/withApkInstaller",
       "./plugins/withAndroidReleaseSigning",
-      "expo-sharing"
+      "expo-sharing",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true
